@@ -1,0 +1,1 @@
+{"type":"https://datatracker.ietf.org/doc/html/rfc7235#section-3.1","title":"Unauthorized","detail":"Failed to extract claims from token.","instance":"https://edge-platform.sitecorecloud.io/op/ce24e15e-ef79-4d83-aef6-4cd944fcad10/search/search-ingestion/v1/index/f33d49b3-f7fa-4dcb-959c-f3f209cf4ba8","status":401}

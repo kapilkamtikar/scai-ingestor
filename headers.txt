@@ -1,0 +1,16 @@
+HTTP/1.1 401 Unauthorized
+Date: Fri, 23 Oct 2026 10:59:17 GMT
+Content-Type: application/json
+Content-Length: 314
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: *
+Access-Control-Allow-Methods: *
+Access-Control-Expose-Headers: *
+x-sc-correlation-id: ffd3dcda5b8f499ca3a85ef4476313a4
+Strict-Transport-Security: max-age=2592000; includeSubDomains; preload
+set-cookie: __cf_bm=E.pJv09gPEw7de54WMKWcIYGi19_7I3kaoJBa9tZR24-1792753157.2338614-1.0.1.1-TN1mjBqnZw3Qotv96vMS1JAgqBvNAM0R9bUjtx99G92Ya0O_qd70dfKzCyl7a7vD3Di.NGgXjYdy1gXduGoYcUKCsy1qw1u9UC4iRltIwMpTI_wBuIl13.PzxgGvhPdt; HttpOnly; SameSite=None; Secure; Path=/; Domain=sitecorecloud.io; Expires=Fri, 23 Oct 2026 11:29:17 GMT
+Server: cloudflare
+CF-RAY: a4f03b40b9ca71b6-BOM
+alt-svc: h3=":443"; ma=86400
+
